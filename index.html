@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kash Prabhu — Student Portfolio</title>
+    <meta name="description" content="Student portfolio showcasing projects, skills, and contact information.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="site-brand" href="#">Kash Prabhu</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="hero" class="hero">
+            <div class="container hero-inner">
+                <h1 class="hero-title">Kash Prabhu</h1>
+                <p class="hero-sub">First‑year Business Administration &amp; Computer Science student studying at the
+                    University of California, Irvine.</p>
+                <p class="hero-cta">
+                    <a class="btn primary" href="#projects">View projects</a>
+                    <a class="btn ghost" href="#contact">Get in touch</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About</h2>
+                <p class="lead">Student studying computer science and business, interested in product management and how
+                    technology, strategy, and user experience come together to create successful products.</p>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid" role="list">
+
+                    <!-- Project Card: WebSocket Chat App -->
+                    <article class="card project" role="listitem">
+                        <div class="card-body">
+                            <h3 class="project-title">WebSocket Chat App</h3>
+                            <p class="project-desc">Real-time chat application using WebSockets; supports rooms and live
+                                messaging.</p>
+                            <p class="project-tech">Tech: Node.js · WebSocket · Socket.IO · HTML · CSS</p>
+                        </div>
+                        <div class="card-actions">
+                            <a class="btn small" href="https://github.com/kashprab/chatapp" target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Open WebSocket Chat App on GitHub (opens in new tab)">View on GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card project" role="listitem">
+                        <div class="card-body">
+                            <h3 class="project-title">Incoming</h3>
+                            <p class="project-desc">Details coming soon — working on a new project, will post the repo
+                                when ready.</p>
+                            <p class="project-tech">Tech: TBA</p>
+                        </div>
+                        <div class="card-actions">
+                            <a class="btn small" href="https://github.com/kashprab" target="_blank"
+                                rel="noopener noreferrer" aria-label="Open GitHub profile for updates">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card project" role="listitem">
+                        <div class="card-body">
+                            <h3 class="project-title">Incoming</h3>
+                            <p class="project-desc">Details coming soon — another project in progress; repo will appear
+                                on my GitHub.</p>
+                            <p class="project-tech">Tech: TBA</p>
+                        </div>
+                        <div class="card-actions">
+                            <a class="btn small" href="https://github.com/kashprab" target="_blank"
+                                rel="noopener noreferrer" aria-label="Open GitHub profile for updates">GitHub</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML &amp; CSS</li>
+                    <li>JavaScript / Python</li>
+                    <li>Version Control (Git)</li>
+                    <li>Basic Node.js</li>
+                    <li>Accessibility best practices</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <p class="lead">I'm open to collaboration, internships, and mentorship. Reach out via email or find me
+                    on GitHub and LinkedIn.</p>
+                <p class="contact-links">
+                    <a class="btn" href="mailto:kashprabhu1@gmail.com"
+                        aria-label="Send email to Kash Prabhu">kashprabhu1@gmail.com</a>
+                    <a class="btn" href="tel:+18587806084" aria-label="Call Kash Prabhu">(858) 780‑6084</a>
+                    <a class="btn" href="https://github.com/kashprab" aria-label="Open GitHub profile">GitHub</a>
+                    <a class="btn" href="https://www.linkedin.com/in/kashpr"
+                        aria-label="Open LinkedIn profile">LinkedIn</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year">2025</span> Kash Prabhu — Built with HTML &amp; CSS</p>
+        </div>
+    </footer>
+
+    <script>
+        // Small script to keep year current and improve accessibility focus when navigating
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Enable skip-to-main via keyboard by focusing main when hash changes to '#main' (optional)
+        // No heavy JS used — keeps site accessible with keyboard nav
+    </script>
+</body>
+
+</html>
